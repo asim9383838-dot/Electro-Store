@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Electro Store - smartphones, laptops, audio and electronics accessories.">
+    <title>Electro Store | Smart Tech. Better Life.</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Announcement bar -->
+    <div class="announcement-bar">
+        <div class="announcement-inner">
+            <p>🚚 Free delivery on orders over Rs. 10,000</p>
+            <div class="announcement-links"><span>PKR ₨</span><span>Help Center</span></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-main">
+            <a class="brand" href="#" aria-label="Electro Store home">
+                <span class="brand-mark">E</span>
+                <span class="brand-copy"><strong>ELECTRO STORE</strong><small>SMART TECH. BETTER LIFE.</small></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+            <nav class="main-nav" id="mainNav">
+                <a class="active" href="#home">Home</a>
+                <a href="#categories">Shop</a>
+                <a href="#categories">Categories</a>
+                <a href="#brands">Brands</a>
+                <a href="#deals">Deals</a>
+                <a href="#latest">New Arrivals</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="header-tools">
+                <label class="search-box">
+                    <span aria-hidden="true">⌕</span>
+                    <input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products">
+                </label>
+                <button class="icon-button" id="accountButton" aria-label="Account" title="Account">♙</button>
+                <button class="icon-button cart-button" id="cartButton" aria-label="Shopping cart" title="Shopping cart">
+                    🛍 <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero container" id="home">
+            <div class="hero-copy">
+                <span class="eyebrow">THE NEXT LEVEL OF TECHNOLOGY</span>
+                <h1>Tech That <span>Powers</span> Your Life</h1>
+                <p>Discover the latest electronics, smart devices and accessories at the best prices.</p>
+                <a class="primary-button" href="#best-sellers">SHOP NOW <span>→</span></a>
+                <div class="hero-dots"><span class="dot active"></span><span class="dot"></span><span class="dot"></span></div>
+            </div>
+            <div class="hero-visual">
+                <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=1100&q=85" alt="Laptop and modern electronic devices">
+                <div class="hero-float-card"><span>✦</span><div><strong>Latest Technology</strong><small>Explore new arrivals</small></div></div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="services container" aria-label="Store benefits">
+            <div class="service-item"><span class="service-icon">♢</span><div><strong>100% Genuine Products</strong><small>Quality you can trust</small></div></div>
+            <div class="service-item"><span class="service-icon">✓</span><div><strong>Official Warranty</strong><small>Shop with confidence</small></div></div>
+            <div class="service-item"><span class="service-icon">⌁</span><div><strong>Easy Returns</strong><small>Simple return process</small></div></div>
+            <div class="service-item"><span class="service-icon">▣</span><div><strong>Secure Checkout</strong><small>Your data stays safe</small></div></div>
+        </section>
+
+        <!-- Featured category tiles -->
+        <section class="featured-categories container" id="categories">
+            <a class="feature-tile" href="#productGrid" data-category-link="Mobiles">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=300&q=80" alt="Smartphone">
+                <span><strong>MOBILES</strong><small>Shop Now →</small></span>
+            </a>
+            <a class="feature-tile" href="#productGrid" data-category-link="Laptops">
+                <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=300&q=80" alt="Laptop">
+                <span><strong>LAPTOPS</strong><small>Shop Now →</small></span>
+            </a>
+            <a class="feature-tile" href="#productGrid" data-category-link="Audio">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=300&q=80" alt="Headphones">
+                <span><strong>AUDIO</strong><small>Shop Now →</small></span>
+            </a>
+            <a class="feature-tile" href="#productGrid" data-category-link="Accessories">
+                <img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=300&q=80" alt="Wireless earbuds">
+                <span><strong>ACCESSORIES</strong><small>Shop Now →</small></span>
+            </a>
+            <a class="feature-tile" href="#productGrid" data-category-link="Wearables">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=300&q=80" alt="Smart watch">
+                <span><strong>SMART WATCHES</strong><small>Shop Now →</small></span>
+            </a>
+            <a class="feature-tile" href="#productGrid" data-category-link="Gaming">
+                <img src="https://images.unsplash.com/photo-1592840496694-26d035b52b48?auto=format&fit=crop&w=300&q=80" alt="Gaming controller">
+                <span><strong>GAMING</strong><small>Shop Now →</small></span>
+            </a>
+        </section>
+
+        <!-- Popular categories -->
+        <section class="section container">
+            <div class="section-heading">
+                <div><span class="eyebrow">EXPLORE OUR STORE</span><h2>Popular Categories</h2></div>
+                <a class="view-all" href="#best-sellers" data-category-link="All">VIEW ALL PRODUCTS ↗</a>
+            </div>
+            <div class="category-grid">
+                <button class="category-card" data-category="Mobiles"><span class="category-image"><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=500&q=80" alt="Smartphones"></span><strong>SMARTPHONES</strong></button>
+                <button class="category-card" data-category="Laptops"><span class="category-image"><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=500&q=80" alt="Laptops"></span><strong>LAPTOPS</strong></button>
+                <button class="category-card" data-category="Audio"><span class="category-image"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=500&q=80" alt="Headphones"></span><strong>HEADPHONES</strong></button>
+                <button class="category-card" data-category="Tablets"><span class="category-image"><img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=500&q=80" alt="Tablet"></span><strong>TABLETS</strong></button>
+                <button class="category-card" data-category="Gaming"><span class="category-image"><img src="https://images.unsplash.com/photo-1592840496694-26d035b52b48?auto=format&fit=crop&w=500&q=80" alt="Gaming controller"></span><strong>GAMING</strong></button>
+                <button class="category-card" data-category="Cameras"><span class="category-image"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=500&q=80" alt="Camera"></span><strong>CAMERAS</strong></button>
+                <button class="category-card" data-category="Wearables"><span class="category-image"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=80" alt="Smart watch"></span><strong>SMART WATCHES</strong></button>
+                <button class="category-card" data-category="Accessories"><span class="category-image"><img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=500&q=80" alt="Accessories"></span><strong>ACCESSORIES</strong></button>
+                <button class="category-card" data-category="Printers"><span class="category-image"><img src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=500&q=80" alt="Printer"></span><strong>PRINTERS</strong></button>
+                <button class="category-card" data-category="Networking"><span class="category-image"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=500&q=80" alt="Networking router"></span><strong>NETWORKING</strong></button>
+                <button class="category-card" data-category="TVs"><span class="category-image"><img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=500&q=80" alt="Smart television"></span><strong>SMART TVS</strong></button>
+                <button class="category-card" data-category="Smart Home"><span class="category-image"><img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=500&q=80" alt="Smart home device"></span><strong>SMART HOME</strong></button>
+                <button class="category-card" data-category="Storage"><span class="category-image"><img src="assets/storage-drive.svg" alt="External storage drive"></span><strong>STORAGE</strong></button>
+                <button class="category-card" data-category="Components"><span class="category-image"><img src="https://images.unsplash.com/photo-1555617981-dac3880eac6e?auto=format&fit=crop&w=500&q=80" alt="Computer components"></span><strong>PC COMPONENTS</strong></button>
+            </div>
+        </section>
+
+        <!-- Best sellers -->
+        <section class="section product-section" id="best-sellers">
+            <div class="container">
+                <div class="section-heading">
+                    <div><span class="eyebrow">CUSTOMER FAVORITES</span><h2>Best Sellers</h2></div>
+                    <a class="view-all" href="#best-sellers" data-category-link="All">VIEW ALL ↗</a>
+                </div>
+                <div class="product-grid" id="productGrid"></div>
+            </div>
+        </section>
+
+        <!-- Deals banner -->
+        <section class="deal-banner container" id="deals">
+            <div><span class="eyebrow">LIMITED TIME OFFER</span><h2>Upgrade your setup.<br><span>Save more today.</span></h2><p>Find great deals on selected tech essentials.</p><a href="#best-sellers" class="primary-button">EXPLORE DEALS →</a></div>
+            <div class="deal-art">TECH<br><span>DEALS</span><b>↗</b></div>
+        </section>
+
+        <!-- Latest products -->
+        <section class="section container" id="latest">
+            <div class="section-heading">
+                <div><span class="eyebrow">JUST ARRIVED</span><h2>New Arrivals</h2></div>
+                <a class="view-all" href="#best-sellers" data-category-link="All">VIEW ALL ↗</a>
+            </div>
+            <div class="product-grid" id="latestGrid"></div>
+        </section>
+
+
+        <!-- Contact page section -->
+        <section class="contact-section container" id="contact">
+            <div class="contact-copy">
+                <span class="eyebrow">WE ARE HERE TO HELP</span>
+                <h2>Contact <span>Our Team</span></h2>
+                <p>Have a question about a product, delivery or order? Send us a message and our team will get back to you.</p>
+                <div class="contact-detail"><strong>Email</strong><span>info@electrostore.com</span></div>
+                <div class="contact-detail"><strong>Phone</strong><span>+92 300 1234567</span></div>
+                <div class="contact-detail"><strong>Location</strong><span>Pakistan</span></div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <label for="contactName">Your Name</label>
+                <input id="contactName" type="text" placeholder="Enter your name" required>
+                <label for="contactEmail">Email Address</label>
+                <input id="contactEmail" type="email" placeholder="Enter your email" required>
+                <label for="contactMessage">Your Message</label>
+                <textarea id="contactMessage" rows="5" placeholder="How can we help you?" required></textarea>
+                <button class="primary-button" type="submit">SEND MESSAGE →</button>
+                <p id="contactFeedback" class="contact-feedback" role="status"></p>
+            </form>
+        </section>
+
+        <!-- Brands -->
+        <section class="brands-section" id="brands">
+            <div class="container brands-inner">
+                <span>SHOP TOP BRANDS</span><strong>Apple</strong><strong>Samsung</strong><strong>SONY</strong><strong>JBL</strong><strong>Logitech</strong><strong>Canon</strong>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a class="brand footer-brand" href="#"><span class="brand-mark">E</span><span class="brand-copy"><strong>ELECTRO STORE</strong><small>SMART TECH. BETTER LIFE.</small></span></a>
+                <p>Your trusted destination for the latest electronics, smart devices and accessories.</p>
+                <div class="social-links"><button type="button" data-share="Facebook">f</button><button type="button" data-share="Instagram">◎</button><button type="button" data-share="YouTube">▶</button></div>
+            </div>
+            <div><h3>Quick Links</h3><a href="#home">Home</a><a href="#categories">Shop</a><a href="#best-sellers">Best Sellers</a><a href="#latest">New Arrivals</a><a href="#contact">Contact Us</a></div>
+            <div><h3>Customer Care</h3><a href="#contact">Contact Us</a><a href="#" data-info="shipping">Shipping Policy</a><a href="#" data-info="returns">Returns &amp; Refunds</a><a href="#" data-info="faqs">FAQs</a></div>
+            <div><h3>Get in Touch</h3><p>Pakistan</p><p>info@electrostore.com</p><p>+92 300 1234567</p><h3 class="newsletter-title">Stay in the loop</h3><form class="newsletter" id="newsletterForm"><input type="email" id="newsletterEmail" placeholder="Your email address" required><button type="submit" aria-label="Subscribe">→</button></form><small id="newsletterMessage" class="newsletter-message"></small></div>
+        </div>
+        <div class="container footer-bottom"><span>© 2026 Electro Store. All rights reserved.</span><span><a href="#" data-info="privacy">Privacy Policy</a>　 <a href="#" data-info="terms">Terms &amp; Conditions</a></span></div>
+    </footer>
+
+    <!-- Cart side panel -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+        <div class="cart-header"><h2>Your Cart</h2><button id="closeCart" aria-label="Close cart">✕</button></div>
+        <div id="cartItems" class="cart-items"><p class="empty-cart">Your cart is empty.</p></div>
+        <div class="cart-total"><strong>Total</strong><strong id="cartTotal">Rs. 0</strong></div>
+        <button class="checkout-button" id="checkoutButton">Continue to Checkout</button>
+        <p class="cart-note">Demo store: checkout is not connected to a payment gateway.</p>
+    </aside>
+    <a class="whatsapp-float" href="https://wa.me/923001234567?text=Assalam-o-Alaikum%2C%20I%20need%20help%20with%20a%20product." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><span>💬</span><small>WhatsApp</small></a>
+    <!-- Reusable information and account dialogs -->
+    <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+        <section class="site-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="modal-close" id="modalClose" aria-label="Close dialog">✕</button>
+            <div id="modalContent"></div>
+        </section>
+    </div>
+    <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
